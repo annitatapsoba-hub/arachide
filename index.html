@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagnes du Faso | Élégance traditionnelle</title>
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ===== RESET & VARIABLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #b85c1a;       /* terre cuite */
+      --primary-dark: #8a3e0a;
+      --secondary: #1e3a2f;     /* vert forêt */
+      --gold: #d4a11e;
+      --cream: #edeffe;
+      --text-dark: #2c2c2c;
+      --text-light: #fefefe;
+      --shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      --transition: all 0.3s ease;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ===== HEADER & NAVIGATION ===== */
+    header {
+      background: var(--secondary);
+      color: var(--text-light);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .logo i {
+      font-size: 2.2rem;
+    }
+
+    .logo span {
+      color: var(--text-light);
+      font-weight: 300;
+      font-size: 1.2rem;
+      margin-left: 4px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text-light);
+      font-weight: 500;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: var(--transition);
+      font-size: 1.05rem;
+    }
+
+    nav a:hover, nav a.active {
+      border-bottom-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .cart-icon {
+      position: relative;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-light);
+      transition: var(--transition);
+    }
+
+    .cart-icon:hover {
+      color: var(--gold);
+    }
+
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -10px;
+      background: var(--gold);
+      color: var(--secondary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background: linear-gradient(105deg, rgba(30, 58, 47, 0.92) 0%, rgba(30, 58, 47, 0.7) 100%), url('https://images.pexels.com/photos/6213931/pexels-photo-6213931.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      padding: 70px 0;
+      color: var(--text-light);
+      margin-bottom: 48px;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 i {
+      color: var(--gold);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 32px;
+      opacity: 0.95;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--secondary);
+      padding: 14px 36px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn:hover {
+      background: #e4b63a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      margin-left: 12px;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--secondary);
+    }
+
+    /* ===== SECTION TITRES ===== */
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title h2 {
+      font-size: 2.4rem;
+      color: var(--secondary);
+      display: inline-block;
+      border-bottom: 4px solid var(--gold);
+      padding-bottom: 8px;
+    }
+
+    .section-title p {
+      color: #5a5a5a;
+      max-width: 600px;
+      margin: 16px auto 0;
+      font-size: 1.1rem;
+    }
+
+    /* ===== CATALOGUE PRODUITS ===== */
+    .catalogue {
+      padding: 24px 0 64px;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .filter-btn {
+      background: #e8e0d5;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 30px;
+      font-weight: 600;
+      color: var(--secondary);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--secondary);
+      color: var(--text-light);
+      box-shadow: 0 4px 10px rgba(30, 58, 47, 0.3);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 28px rgba(0, 0, 0, 0.12);
+    }
+
+    .product-img {
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 30px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .product-info {
+      padding: 18px 16px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-info h3 {
+      font-size: 1.25rem;
+      color: var(--secondary);
+      margin-bottom: 6px;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .product-price {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 8px 0 14px;
+    }
+
+    .product-price small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #888;
+      margin-left: 4px;
+    }
+
+    .add-to-cart {
+      background: var(--secondary);
+      color: #fff;
+      border: none;
+      padding: 12px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: var(--transition);
+      margin-top: auto;
+      width: 100%;
+    }
+
+    .add-to-cart:hover {
+      background: var(--primary-dark);
+    }
+
+    /* ===== PANIER MODAL ===== */
+    .cart-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .cart-modal.open {
+      display: flex;
+    }
+
+    .cart-content {
+      background: #fff;
+      width: 100%;
+      max-width: 500px;
+      border-radius: 24px;
+      padding: 24px 28px;
+      box-shadow: 0 30px 50px rgba(0, 0, 0, 0.3);
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 14px;
+    }
+
+    .cart-header h3 {
+      font-size: 1.7rem;
+      color: var(--secondary);
+    }
+
+    .close-cart {
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: #888;
+      transition: var(--transition);
+    }
+
+    .close-cart:hover {
+      color: var(--primary);
+      transform: scale(1.1);
+    }
+
+    .cart-items {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px dashed #ddd;
+    }
+
+    .cart-item-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cart-item-img {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .cart-item-name {
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .cart-item-price {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .cart-item-remove {
+      background: none;
+      border: none;
+      color: #b33;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .cart-item-remove:hover {
+      color: #ff0000;
+      transform: scale(1.2);
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin: 20px 0;
+      padding-top: 12px;
+      border-top: 2px solid #eee;
+    }
+
+    .cart-total span:last-child {
+      color: var(--primary);
+    }
+
+    .checkout-btn {
+      width: 100%;
+      background: var(--gold);
+      color: var(--secondary);
+      border: none;
+      padding: 14px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .checkout-btn:hover {
+      background: #e4b63a;
+    }
+
+    /* ===== CONTACT & INTERNATIONAL ===== */
+    .contact-section {
+      background: var(--secondary);
+      color: var(--text-light);
+      padding: 64px 0;
+      border-radius: 0;
+      margin-top: 32px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      color: var(--gold);
+    }
+
+    .contact-info p {
+      margin-bottom: 24px;
+      opacity: 0.9;
+    }
+
+    .contact-details {
+      list-style: none;
+    }
+
+    .contact-details li {
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+    }
+
+    .contact-details i {
+      color: var(--gold);
+      width: 24px;
+      font-size: 1.3rem;
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 32px;
+      border-radius: 24px;
+      backdrop-filter: blur(4px);
+    }
+
+    .contact-form h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: var(--gold);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      background: #fff;
+      color: var(--text-dark);
+      transition: var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: 3px solid var(--gold);
+    }
+
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      background: var(--gold);
+      color: var(--secondary);
+      border: none;
+      padding: 14px 28px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      width: 100%;
+    }
+
+    .submit-btn:hover {
+      background: #e4b63a;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #0f1f18;
+      color: #ccc;
+      text-align: center;
+      padding: 32px 0;
+      margin-top: 0;
+    }
+
+    footer p {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    footer i {
+      color: var(--gold);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 850px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .header-flex {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .btn-outline {
+        margin-left: 0;
+        margin-top: 8px;
+      }
+
+      .hero .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 8px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      }
+    }
+
+    @media (max-width: 500px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title h2 {
+        font-size: 1.8rem;
+      }
+
+      .cart-content {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <i class="fas fa-tshirt"></i>
+        Pagnes du Faso <span>| Ouagadougou</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Accueil</a></li>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#contact">International</a></li>
+          <li>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-bag"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1><i class="fas fa-globe-africa"></i> Pagnes traditionnels du Burkina </h1>
+      <p>Découvrez l'authenticité et la richesse des tissus faits main du grand marché de Ouagadougou. Livraison internationale disponible.</p>
+      <div>
+        <a href="#catalogue" class="btn"><i class="fas fa-arrow-down"></i> Voir le catalogue</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-shipping-fast"></i> Commander à l'international</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATALOGUE ===== -->
+  <section class="catalogue container" id="catalogue">
+    <div class="section-title">
+      <h2>Nos plus beaux pagnes</h2>
+      <p>Sélectionnés avec soin auprès des  <strong>artisans du grand marché</strong> <br> <em>Chaque pièce est unique</em>.</p>
+    </div>
+<hr>
+<br>
+    <!-- Filtres -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Tous</button>
+      <button class="filter-btn" data-filter="wax">Wax</button>
+      <button class="filter-btn" data-filter="bogolan">Bogolan</button>
+      <button class="filter-btn" data-filter="kente">Kente</button>
+    </div>
+
+    <!-- Grille produits -->
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- ===== PANIER MODAL ===== -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-bag"></i> Mon panier</h3>
+        <button class="close-cart" id="closeCart">&times;</button>
+      </div>
+      <ul class="cart-items" id="cartItemsList">
+        <!-- Rempli par JS -->
+      </ul>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">0 FCFA</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn"><i class="fas fa-check-circle"></i> Passer commande</button>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT & INTERNATIONAL ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2><i class="fas fa-globe"></i> Vente à l'international</h2>
+        <p>Nous expédions nos pagnes traditionnels partout dans le monde. Contactez-nous pour un devis personnalisé et des frais de livraison adaptés à votre pays.</p>
+        <ul class="contact-details">
+          <li><i class="fas fa-map-marker-alt"></i> Grand marché de Ouagadougou, Burkina Faso</li>
+          <li><i class="fas fa-phone-alt"></i> +226 70 12 34 56</li>
+          <li><i class="fas fa-envelope"></i> contact@pagnesdufaso.bf</li>
+          <li><i class="fab fa-whatsapp"></i> WhatsApp : +226 70 12 34 56</li>
+          <li><i class="fas fa-clock"></i> Lun-Sam : 8h - 19h</li>
+        </ul>
+      </div>
+
+      <div class="contact-form">
+        <h3>Demande d'information</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" placeholder="Votre nom" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="vous@exemple.com" required>
+          </div>
+          <div class="form-group">
+            <label for="country">Pays de livraison</label>
+            <select id="country" required>
+              <option value="">Sélectionnez votre pays</option>
+              <option value="France">France</option>
+              <option value="USA">États-Unis</option>
+              <option value="Canada">Canada</option>
+              <option value="Belgique">Belgique</option>
+              <option value="Suisse">Suisse</option>
+              <option value="Sénégal">Sénégal</option>
+              <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+              <option value="Autre">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Votre demande concernant les pagnes, quantités, etc."></textarea>
+          </div>
+          <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Envoyer la demande</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <p><i class="fas fa-tshirt"></i> Pagnes du Faso – Élégance traditionnelle du Burkina Faso</p>
+      <p>&copy; 2025 – Tous droits réservés. Grand marché de Ouagadougou.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    (function() {
+      // ===== DONNÉES PRODUITS =====
+      const products = [
+        {
+          id: 1,
+          name: "Wax Royal",
+          desc: "Tissu wax aux couleurs vives, motif traditionnel ashanti.",
+          price: 15000,
+          category: "wax",
+          image: "https://images.pexels.com/photos/6213931/pexels-photo-6213931.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 2,
+          name: "Bogolan Faso",
+          desc: "Bogolan authentique teint à la main, motif géométrique.",
+          price: 22000,
+          category: "bogolan",
+          image: "https://images.pexels.com/photos/4041684/pexels-photo-4041684.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 3,
+          name: "Kente Royal",
+          desc: "Tissu kente tissé main, éclat doré et vert.",
+          price: 35000,
+          category: "kente",
+          image: "https://images.pexels.com/photos/6213932/pexels-photo-6213932.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 4,
+          name: "Wax Soleil",
+          desc: "Wax jaune et orange, parfait pour les cérémonies.",
+          price: 18000,
+          category: "wax",
+          image: "https://images.pexels.com/photos/6213934/pexels-photo-6213934.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 5,
+          name: "Bogolan Nuit",
+          desc: "Bogolan foncé, motif étoilé, teinture naturelle.",
+          price: 25000,
+          category: "bogolan",
+          image: "https://images.pexels.com/photos/4041686/pexels-photo-4041686.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 6,
+          name: "Kente Émeraude",
+          desc: "Kente vert et or, tissage traditionnel du Ghana.",
+          price: 38000,
+          category: "kente",
+          image: "https://images.pexels.com/photos/6213935/pexels-photo-6213935.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 7,
+          name: "Wax Terracotta",
+          desc: "Wax aux tons terre cuite, motif floral stylisé.",
+          price: 16000,
+          category: "wax",
+          image: "https://images.pexels.com/photos/6213936/pexels-photo-6213936.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        },
+        {
+          id: 8,
+          name: "Bogolan Doré",
+          desc: "Bogolan avec touches dorées, pièce unique.",
+          price: 28000,
+          category: "bogolan",
+          image: "https://images.pexels.com/photos/4041688/pexels-photo-4041688.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+        }
+      ];
+
+      // ===== ÉTAT DU PANIER =====
+      let cart = [];
+      // Charger depuis localStorage si disponible
+      try {
+        const saved = localStorage.getItem('pagnesCart');
+        if (saved) cart = JSON.parse(saved);
+      } catch (e) { /* ignore */ }
+
+      // ===== RÉFÉRENCES DOM =====
+      const productGrid = document.getElementById('productGrid');
+      const cartIcon = document.getElementById('cartIcon');
+      const cartModal = document.getElementById('cartModal');
+      const closeCart = document.getElementById('closeCart');
+      const cartItemsList = document.getElementById('cartItemsList');
+      const cartTotal = document.getElementById('cartTotal');
+      const cartCount = document.getElementById('cartCount');
+      const checkoutBtn = document.getElementById('checkoutBtn');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const contactForm = document.getElementById('contactForm');
+
+      // ===== FONCTIONS =====
+      function formatPrice(price) {
+        return price.toLocaleString('fr-FR') + ' FCFA';
+      }
+
+      // Sauvegarder panier
+      function saveCart() {
+        try {
+          localStorage.setItem('pagnesCart', JSON.stringify(cart));
+        } catch (e) { /* ignore */ }
+      }
+
+      // Mettre à jour compteur
+      function updateCartCount() {
+        const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+        cartCount.textContent = totalItems;
+      }
+
+      // Afficher les produits selon filtre
+      function renderProducts(filter = 'all') {
+        const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+        productGrid.innerHTML = filtered.map(p => `
+          <div class="product-card" data-id="${p.id}">
+            <div class="product-img" style="background-image: url('${p.image}');">
+              <span class="product-tag">${p.category}</span>
+            </div>
+            <div class="product-info">
+              <h3>${p.name}</h3>
+              <p class="product-desc">${p.desc}</p>
+              <div class="product-price">${formatPrice(p.price)} <small>/ pagne</small></div>
+              <button class="add-to-cart" data-id="${p.id}">
+                <i class="fas fa-cart-plus"></i> Ajouter au panier
+              </button>
+            </div>
+          </div>
+        `).join('');
+
+        // Attacher les événements aux boutons "Ajouter au panier"
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const id = parseInt(btn.dataset.id);
+            addToCart(id);
+          });
+        });
+      }
+
+      // Ajouter au panier
+      function addToCart(productId) {
+        const product = products.find(p => p.id === productId);
+        if (!product) return;
+
+        const existing = cart.find(item => item.id === productId);
+        if (existing) {
+          existing.quantity += 1;
+        } else {
+          cart.push({
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            image: product.image,
+            quantity: 1
+          });
+        }
+
+        saveCart();
+        updateCartCount();
+        renderCartItems();
+
+        // Feedback visuel
+        const btn = document.querySelector(`.add-to-cart[data-id="${productId}"]`);
+        if (btn) {
+          const originalText = btn.innerHTML;
+          btn.innerHTML = '<i class="fas fa-check"></i> Ajouté !';
+          btn.style.background = '#2e7d32';
+          setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.style.background = '';
+          }, 1200);
+        }
+      }
+
+      // Afficher les articles du panier
+      function renderCartItems() {
+        if (cart.length === 0) {
+          cartItemsList.innerHTML = '<li style="text-align:center; padding:20px; color:#888;">Votre panier est vide</li>';
+          cartTotal.textContent = '0 FCFA';
+          return;
+        }
+
+        cartItemsList.innerHTML = cart.map(item => `
+          <li class="cart-item">
+            <div class="cart-item-info">
+              <div class="cart-item-img" style="background-image: url('${item.image}');"></div>
+              <div>
+                <div class="cart-item-name">${item.name} <span style="font-weight:400; color:#888;">x${item.quantity}</span></div>
+                <div class="cart-item-price">${formatPrice(item.price * item.quantity)}</div>
+              </div>
+            </div>
+            <button class="cart-item-remove" data-id="${item.id}"><i class="fas fa-trash-alt"></i></button>
+          </li>
+        `).join('');
+
+        const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+        cartTotal.textContent = formatPrice(total);
+
+        // Attacher les événements de suppression
+        document.querySelectorAll('.cart-item-remove').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const id = parseInt(btn.dataset.id);
+            removeFromCart(id);
+          });
+        });
+      }
+
+      // Supprimer un article
+      function removeFromCart(productId) {
+        cart = cart.filter(item => item.id !== productId);
+        saveCart();
+        updateCartCount();
+        renderCartItems();
+      }
+
+      // Vider le panier (après commande)
+      function clearCart() {
+        cart = [];
+        saveCart();
+        updateCartCount();
+        renderCartItems();
+      }
+
+      // Ouvrir / fermer le panier
+      function openCart() {
+        cartModal.classList.add('open');
+        renderCartItems();
+      }
+
+      function closeCartModal() {
+        cartModal.classList.remove('open');
+      }
+
+      // ===== ÉVÉNEMENTS =====
+      // Filtres
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          renderProducts(filter);
+        });
+      });
+
+      // Panier
+      cartIcon.addEventListener('click', openCart);
+      closeCart.addEventListener('click', closeCartModal);
+      cartModal.addEventListener('click', (e) => {
+        if (e.target === cartModal) closeCartModal();
+      });
+
+      // Commande
+      checkoutBtn.addEventListener('click', () => {
+        if (cart.length === 0) {
+          alert('Votre panier est vide. Ajoutez des pagnes avant de commander.');
+          return;
+        }
+        const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+        const message = `Merci pour votre commande de ${formatPrice(total)} !\n\nNous vous contacterons rapidement pour organiser la livraison internationale.\n\nPagnes du Faso – Ouagadougou`;
+        alert(message);
+        clearCart();
+        closeCartModal();
+      });
+
+      // Formulaire de contact
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const country = document.getElementById('country').value;
+        const message = document.getElementById('message').value.trim();
+
+        if (!name || !email || !country) {
+          alert('Veuillez remplir tous les champs obligatoires.');
+          return;
+        }
+
+        alert(`Merci ${name} ! Votre demande d'information pour une livraison en ${country} a bien été envoyée.\nNous vous répondrons à ${email} sous 48h.`);
+        contactForm.reset();
+      });
+
+      // ===== INITIALISATION =====
+      renderProducts('all');
+      updateCartCount();
+      renderCartItems();
+
+      // Mettre à jour l'icône du panier au chargement
+      // (déjà fait par updateCartCount)
+    })();
+  </script>
+</body>
+</html>
